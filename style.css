@@ -1,0 +1,64 @@
+/*https://uiverse.io/pharmacist-sabot/great-falcon-83*/
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-family: Arial;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    padding: 20px;
+}
+
+/* FORM */
+.form-section {
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    padding: 8px;
+}
+
+textarea {
+    height: 80px;
+}
+
+.rating-row {
+    justify-content: flex-start;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* REVIEWS */
+.reviews {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.review-card {
+    width: 30%;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+}
